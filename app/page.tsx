@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { supabase } from '@/lib/supabase';
 
 export default function Home() {
   return (
@@ -12,18 +13,12 @@ export default function Home() {
           height={38}
           priority
         />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+        <div className="text-center sm:text-left">
+          <h1 className="text-2xl font-bold mb-4">Next.js + Supabase + Vercel</h1>
+          <p className="text-sm/6 text-gray-600 mb-4">
+            Your project is connected and ready to go!
+          </p>
+        </div>
 
         <div className="flex gap-4 items-center flex-col sm:flex-row">
           <a
